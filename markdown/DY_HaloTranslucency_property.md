@@ -1,0 +1,18 @@
+# HaloTranslucency Property
+
+### Description
+
+The **HaloTranslucency** property specifies the translucency value to be
+applied to the halo of the text. The Behavior Type is Constant or
+Dynamic, the Node Location is Leaf node, the Animation is Standard and
+Ramped, and the default value is 0 (opaque).
+
+### DataType
+
+Long
+
+### Remarks
+
+The range of values for this property is between 0 and 100.
+
+For 3D styles, this property is not supported and will be ignored.

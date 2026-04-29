@@ -1,0 +1,48 @@
+#### Viewing Page Parameters {#t131385 .heading4}
+
+1.  Activate a [data
+    window](javascript:toggleInline('130868') "data window"){#h130868
+    .expandinginlinetemplate target="_self"}[ A formatted view of the
+    nongraphic attributes of features, divided vertically by columns and
+    horizontally by rows.]{#d130868 .expandinginline
+    style="display:none"} or [map
+    window](javascript:toggleInline('130837') "map window"){#h130837
+    .expandinginlinetemplate target="_self"}[ The window in which you
+    view feature geometries, images and labels, as well as the North
+    arrow, scale bar, and legend.]{#d130837 .expandinginline
+    style="display:none"} .
+2.  Select ![Application button](o441016.png){#f441016
+    .hgdalloutputslinkedgeomediatemplate height="24" width="45"
+    vspace="0" hspace="0" align="bottom" border="0"} **\> Page Setup**.
+3.  On the **Data Window Page Setup** or **Map Window Page Setup**
+    dialog box, click the tab that contains the information you want to
+    see.
+
++-----------------------------------------------------------------------+
+| ### See Also {#see-also .relatedheading}                              |
+|                                                                       |
+| [Printing Map and Data Window Data](131383.htm){target="_self"}       |
+|                                                                       |
+| [Setting Up a Page to                                                 |
+| Print](setting_up_a_page_to_print.htm){target="_self"}                |
+|                                                                       |
+| [Setting the Paper Size and                                           |
+| Scale](setting_the_paper_size_and_scale.htm){target="_self"}          |
+|                                                                       |
+| [Setting Paper Margins for Map                                        |
+| Windows](setting_paper_margins_for_map_wi.htm){target="_self"}        |
+|                                                                       |
+| [Setting Paper Margins for Data                                       |
+| Windows](setting_paper_margins_for_data_w.htm){target="_self"}        |
+|                                                                       |
+| [Setting Paper Units for Map                                          |
+| Windows](setting_paper_units_for_map_wind.htm){target="_self"}        |
+|                                                                       |
+| [Setting Paper Units for Data                                         |
+| Windows](setting_paper_units_for_data_win.htm){target="_self"}        |
+|                                                                       |
+| [Selecting a Printer](selecting_a_printer.htm){target="_self"}        |
+|                                                                       |
+| [Printing Map and Data Window                                         |
+| Data](printing_map_and_data_window_dat.htm){target="_self"}           |
++-----------------------------------------------------------------------+

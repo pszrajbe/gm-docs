@@ -1,0 +1,63 @@
+# UnitTypeConstants Constants
+
+  ------------------------------------- ------- ---------------------
+  Constant                              Value   Description
+  igUnitAmountOfSubstance               8       Unit Type Constants
+  igUnitAngle                           2       Unit Type Constants
+  igUnitAngularAcceleration             10      Unit Type Constants
+  igUnitAngularMomentum                 11      Unit Type Constants
+  igUnitAngularVelocity                 12      Unit Type Constants
+  igUnitArea                            13      Unit Type Constants
+  igUnitBodyForce                       14      Unit Type Constants
+  igUnitCoefficientOfThermalExpansion   15      Unit Type Constants
+  igUnitDensity                         16      Unit Type Constants
+  igUnitDistance                        1       Unit Type Constants
+  igUnitDynamicViscosity                54      Unit Type Constants
+  igUnitElectricalCapacitance           17      Unit Type Constants
+  igUnitElectricalConductance           18      Unit Type Constants
+  igUnitElectricalFieldStrength         19      Unit Type Constants
+  igUnitElectricalInductance            20      Unit Type Constants
+  igUnitElectricalPotential             21      Unit Type Constants
+  igUnitElectricalResistance            22      Unit Type Constants
+  igUnitElectricCharge                  6       Unit Type Constants
+  igUnitEnergy                          23      Unit Type Constants
+  igUnitEntropy                         24      Unit Type Constants
+  igUnitFilmCoefficient                 25      Unit Type Constants
+  igUnitForce                           26      Unit Type Constants
+  igUnitForcePerArea                    27      Unit Type Constants
+  igUnitForcePerDistance                28      Unit Type Constants
+  igUnitFrequency                       29      Unit Type Constants
+  igUnitHeatCapacity                    30      Unit Type Constants
+  igUnitHeatFluxPerArea                 31      Unit Type Constants
+  igUnitHeatFluxPerDistance             32      Unit Type Constants
+  igUnitHeatSource                      33      Unit Type Constants
+  igUnitIlluminance                     34      Unit Type Constants
+  igUnitKinematicViscosity              55      Unit Type Constants
+  igUnitLinearAcceleration              35      Unit Type Constants
+  igUnitLinearPerAngular                36      Unit Type Constants
+  igUnitLinearVelocity                  37      Unit Type Constants
+  igUnitLuminousFlux                    38      Unit Type Constants
+  igUnitLuminousIntensity               7       Unit Type Constants
+  igUnitMagneticFieldStrength           39      Unit Type Constants
+  igUnitMagneticFlux                    40      Unit Type Constants
+  igUnitMagneticFluxDensity             41      Unit Type Constants
+  igUnitMass                            3       Unit Type Constants
+  igUnitMassFlowRate                    42      Unit Type Constants
+  igUnitMassMomentOfInertia             43      Unit Type Constants
+  igUnitMassPerArea                     44      Unit Type Constants
+  igUnitMassPerLength                   45      Unit Type Constants
+  igUnitMomentum                        46      Unit Type Constants
+  igUnitPerDistance                     47      Unit Type Constants
+  igUnitPower                           48      Unit Type Constants
+  igUnitQuantityOfElectricity           49      Unit Type Constants
+  igUnitRadiantIntensity                50      Unit Type Constants
+  igUnitRotationalStiffness             51      Unit Type Constants
+  igUnitScalar                          58      Unit Type Constants
+  igUnitSecondMomentOfArea              52      Unit Type Constants
+  igUnitSolidAngle                      9       Unit Type Constants
+  igUnitTemperature                     5       Unit Type Constants
+  igUnitThermalConductivity             53      Unit Type Constants
+  igUnitTime                            4       Unit Type Constants
+  igUnitVolume                          56      Unit Type Constants
+  igUnitVolumeFlowRate                  57      Unit Type Constants
+  ------------------------------------- ------- ---------------------

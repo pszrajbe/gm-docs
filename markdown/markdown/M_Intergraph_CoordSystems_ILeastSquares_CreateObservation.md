@@ -1,0 +1,152 @@
+::: {#PageHeader .pageHeader}
+Intergraph Coordinate Systems API Reference
+:::
+
+:::::::::::::::::::::::::: pageBody
+::::::::::::::::::::::::: {#TopicContent .topicContent}
+  -----------------------------------------------------------------------
+  ILeastSquares[]{#LST9954C134_0}
+  CreateObservation Method
+
+  -----------------------------------------------------------------------
+
+[]{.introStyle}
+
+::: summary
+Creates a new observation within the
+[Observations](P_Intergraph_CoordSystems_ILeastSquares_Observations.htm)
+list and returns its
+[IObservation](T_Intergraph_CoordSystems_IObservation.htm) interface to
+the caller.
+:::
+
+**Namespace:**
+ [Intergraph.CoordSystems](N_Intergraph_CoordSystems.htm)\
+**Assembly:**  Intergraph.CoordSystems (in Intergraph.CoordSystems.dll)
+Version: 16.8
+
+::: collapsibleAreaRegion
+[![](../icons/SectionExpanded.png){#ID1RBToggle
+.collapseToggle}Syntax]{.collapsibleRegionTitle
+onclick="SectionExpandCollapse('ID1RB')"
+onkeypress="SectionExpandCollapse_CheckKey('ID1RB', event)"
+tabindex="0"}
+:::
+
+:::::::::::::::: {#ID1RBSection .collapsibleSection}
+::::::::::::::: codeSnippetContainer
+::::::: codeSnippetContainerTabs
+::: {#ID0EDCA_tab1 .codeSnippetContainerTab}
+[C#](#){onclick="javascript:ChangeTab('ID0EDCA','cs','1','4');return false;"}
+:::
+
+::: {#ID0EDCA_tab2 .codeSnippetContainerTab}
+[VB](#){onclick="javascript:ChangeTab('ID0EDCA','vb','2','4');return false;"}
+:::
+
+::: {#ID0EDCA_tab3 .codeSnippetContainerTab}
+[C++](#){onclick="javascript:ChangeTab('ID0EDCA','cpp','3','4');return false;"}
+:::
+
+::: {#ID0EDCA_tab4 .codeSnippetContainerTab}
+[F#](#){onclick="javascript:ChangeTab('ID0EDCA','fs','4','4');return false;"}
+:::
+:::::::
+
+::::::::: codeSnippetContainerCodeContainer
+:::: codeSnippetToolBar
+::: codeSnippetToolBarText
+[Copy](# "Copy"){#ID0EDCA_copyCode .copyCodeSnippet
+onclick="javascript:CopyToClipboard('ID0EDCA');return false;"}
+:::
+::::
+
+::: {#ID0EDCA_code_Div1 .codeSnippetContainerCode style="display: block"}
+``` {xml:space="preserve"}
+IObservation CreateObservation()
+```
+:::
+
+::: {#ID0EDCA_code_Div2 .codeSnippetContainerCode style="display: none"}
+``` {xml:space="preserve"}
+Function CreateObservation As IObservation
+```
+:::
+
+::: {#ID0EDCA_code_Div3 .codeSnippetContainerCode style="display: none"}
+``` {xml:space="preserve"}
+IObservation^ CreateObservation()
+```
+:::
+
+::: {#ID0EDCA_code_Div4 .codeSnippetContainerCode style="display: none"}
+``` {xml:space="preserve"}
+abstract CreateObservation : unit -> IObservation 
+```
+:::
+:::::::::
+:::::::::::::::
+
+#### Return Value {#return-value .subHeading}
+
+Type: [IObservation](T_Intergraph_CoordSystems_IObservation.htm)\
+The [IObservation](T_Intergraph_CoordSystems_IObservation.htm) interface
+for the observation that has been created and added to the
+[Observations](P_Intergraph_CoordSystems_ILeastSquares_Observations.htm)
+list.
+::::::::::::::::
+
+::: collapsibleAreaRegion
+[![](../icons/SectionExpanded.png){#ID2RBToggle
+.collapseToggle}Remarks]{.collapsibleRegionTitle
+onclick="SectionExpandCollapse('ID2RB')"
+onkeypress="SectionExpandCollapse_CheckKey('ID2RB', event)"
+tabindex="0"}
+:::
+
+::: {#ID2RBSection .collapsibleSection}
+The new observation is essentially empty, having no name or description,
+and its coordinate values for both System 1 and System 2 are all set to
+zero.
+
+Adding a new [IObservation](T_Intergraph_CoordSystems_IObservation.htm)
+to the
+[Observations](P_Intergraph_CoordSystems_ILeastSquares_Observations.htm)
+list causes the
+[ILeastSquares](T_Intergraph_CoordSystems_ILeastSquares.htm) interface
+to mark itself as needing to recalculate the transformation. When the
+[ILeastSquares](T_Intergraph_CoordSystems_ILeastSquares.htm) interface
+is in this need-to-calculate state, users cannot obtain statistics (such
+as residual data) or transform points until the situation has been
+rectified by filling out the properties of the new
+[IObservation](T_Intergraph_CoordSystems_IObservation.htm) and calling
+the
+[CalculateTransformation[]{#LST9954C134_1}](M_Intergraph_CoordSystems_ILeastSquares_CalculateTransformation.htm)
+
+method.
+:::
+
+::: {#seeAlsoSection .collapsibleAreaRegion}
+[![](../icons/SectionExpanded.png){#ID3RBToggle .collapseToggle}See
+Also]{.collapsibleRegionTitle onclick="SectionExpandCollapse('ID3RB')"
+onkeypress="SectionExpandCollapse_CheckKey('ID3RB', event)"
+tabindex="0"}
+:::
+
+::::: {#ID3RBSection .collapsibleSection}
+#### Reference {#reference .subHeading}
+
+::: seeAlsoStyle
+[ILeastSquares Interface](T_Intergraph_CoordSystems_ILeastSquares.htm)
+:::
+
+::: seeAlsoStyle
+[Intergraph.CoordSystems Namespace](N_Intergraph_CoordSystems.htm)
+:::
+:::::
+:::::::::::::::::::::::::
+::::::::::::::::::::::::::
+
+::: {#pageFooter .pageFooter}
+Copyright (C) 2010-2023 Intergraph Corporation. All Rights Reserved.
+:::
